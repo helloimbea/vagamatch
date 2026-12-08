@@ -1,0 +1,15 @@
+# Segredos: nunca commitar
+.env
+
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Testes
+.pytest_cache/
+
+# Editor
+.vscode/
